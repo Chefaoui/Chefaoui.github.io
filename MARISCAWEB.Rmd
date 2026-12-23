@@ -18,7 +18,7 @@ output:
 
 La franja intermareal es un ecosistema dinámico donde factores como mareas, clima, temperatura y salinidad influyen en las especies que lo habitan. Para gestionar eficazmente la pesca en estas zonas, como es el caso del marisqueo a pie, se necesitan datos ambientales de alta resolución espacial y temporal. Sin embargo, estos datos se encuentran dispersos y son difíciles de integrar. 
 
-MARISCAWEB ofrece una tecnología innovadora ya que desarrollará nuevas herramientas de software para monitorizar el medio intermareal, mejorando el conocimiento científico y la toma de decisiones respecto a la gestión de la pesca.
+**MARISCAWEB** ofrece una tecnología innovadora ya que desarrollará nuevas herramientas de software para monitorizar el medio intermareal, mejorando el conocimiento científico y la toma de decisiones respecto a la gestión de la pesca.
 
 El proyecto contempla el desarrollo de dos plataformas digitales, utilizando enfoques participativos con el sector de pesca costera artesanal:
 
@@ -30,11 +30,13 @@ Para llevar a cabo estos objetivos se establecerá un sistema robusto para adqui
 
 Los resultados del proyecto serán aplicables a toda la costa española, pero examinará con más detalle determinadas áreas de Galicia, una región afectada por la caída en las capturas de marisco. MARISCAWEB ofrecerá soluciones para entender mejor estos ecosistemas y fortalecer la sostenibilidad y resiliencia de las comunidades costeras.
 
+Para ver la actualización de los resultados del proyecto, visita la [página de MARISCAWEB del Programa Pleamar.](https://www.programapleamar.es/proyectos/mariscaweb-aplicacion-web-para-integrar-y-analizar-el-conocimiento-del-medio-intermareal)
+
 ***
 
 The intertidal zone is a dynamic ecosystem where factors such as tides, weather conditions, temperature, and salinity strongly influence the species that inhabit it. To effectively manage fisheries in these areas—such as hand-gathered shellfishing—high spatial and temporal resolution environmental data are required. However, these data are currently fragmented and difficult to integrate.
 
-In this context, MARISCAWEB provides an innovative technological solution by developing new software tools to monitor the intertidal environment, thereby improving both scientific knowledge and decision-making in fisheries management.
+In this context, **MARISCAWEB** provides an innovative technological solution by developing new software tools to monitor the intertidal environment, thereby improving both scientific knowledge and decision-making in fisheries management.
 
 The project includes the development of two digital platforms, using participatory approaches involving the artisanal coastal fishing sector:
 
@@ -46,9 +48,11 @@ To achieve these objectives, a robust system will be established to acquire, pro
 
 The project results will be applicable along the entire Spanish coastline, although specific areas in Galicia—where shellfish catches have declined—will be studied in greater detail. MARISCAWEB will provide solutions to improve the understanding of these ecosystems and to strengthen the sustainability and resilience of coastal communities.
 
+Please, check updates of the project at [MARISCAWEB "Programa Pleamar" website.](https://www.programapleamar.es/proyectos/mariscaweb-aplicacion-web-para-integrar-y-analizar-el-conocimiento-del-medio-intermareal)
+
+
 ***
 *Este proyecto se desarrolla con la colaboración de la Fundación Biodiversidad del Ministerio para la Transición Ecológica y el Reto Demográfico, a través del Programa Pleamar, y se cofinancia por la Unión Europea por el FEMPA (Fondo Europeo Marítimo, de Pesca y de Acuicultura).*
 
-[<img src="files/logos_Pleamar.jpg" style="width:155%">](https://www.mapa.gob.es/es/pesca/temas/fondos-europeos/fempa/)
-
+[<img src="files/logos_Pleamar.jpg" style="width:115%">](https://www.mapa.gob.es/es/pesca/temas/fondos-europeos/fempa/)
 <img src="files/logoiicg.jpg" style="width:35%">
